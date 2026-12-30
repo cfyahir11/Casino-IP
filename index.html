@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09291e">
+
+  <title>Casino IP | 2027</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="login-page">
+
+  <main class="login-container">
+
+    <section class="login-card">
+
+      <header class="brand">
+        <div class="brand-icon" aria-hidden="true">♠</div>
+
+        <h1>CASINO <span>IP</span></h1>
+
+        <p>Innovación Participativa</p>
+      </header>
+
+      <div class="campaign-date">
+        Abril — Junio 2027
+      </div>
+
+      <h2>Bienvenido</h2>
+
+      <p class="welcome-text">
+        Tus ideas generan fichas.
+        Tus fichas generan oportunidades.
+      </p>
+
+      <form id="loginForm">
+
+        <label for="employeeNumber">
+          Número de empleado
+        </label>
+
+        <input
+          type="text"
+          id="employeeNumber"
+          name="employeeNumber"
+          placeholder="Ingresa tu número de empleado"
+          inputmode="numeric"
+          pattern="[0-9]+"
+          autocomplete="off"
+          required
+        >
+
+        <button type="submit" id="loginButton" disabled>
+          INGRESAR AL CASINO
+        </button>
+
+        <p id="loginMessage" role="status" aria-live="polite">
+          Acceso en configuración.
+        </p>
+
+      </form>
+
+      <div class="game-preview">
+
+        <div class="game-item">
+          <span aria-hidden="true">🎡</span>
+          <p>Ruleta IP</p>
+        </div>
+
+        <div class="game-item">
+          <span aria-hidden="true">🎰</span>
+          <p>Máquina de premios</p>
+        </div>
+
+      </div>
+
+      <footer>
+        <p>Programa IP · Mejora Continua</p>
+        <p>Safran Cabin Tijuana</p>
+      </footer>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
